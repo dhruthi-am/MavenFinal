@@ -7,7 +7,7 @@ pipeline{
 	stages{
 		stage('Checkout'){
 			steps{
-				git branch:'master', url;'https://github.com/dhruthi-am/MavenFinal.git'
+				git branch:'master', url:'https://github.com/dhruthi-am/MavenFinal.git'
 			}
 		}
 		stage('Build'){
